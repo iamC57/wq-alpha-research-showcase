@@ -1,0 +1,188 @@
+[
+ {
+  "name": "add",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "subtract",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "multiply",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "divide",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "abs",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "log",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "sign",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "power",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "max",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "min",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "rank",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "zscore",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "scale",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_rank",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_mean",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_sum",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_delta",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_delay",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_std_dev",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_zscore",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_corr",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_decay_linear",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "ts_backfill",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "group_rank",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "group_zscore",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "group_neutralize",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "regression_neut",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "if_else",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "is_nan",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "winsorize",
+  "scope": [
+   "REGULAR"
+  ]
+ },
+ {
+  "name": "trade_when",
+  "scope": [
+   "REGULAR"
+  ]
+ }
+]

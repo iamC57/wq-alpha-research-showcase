@@ -1,0 +1,38 @@
+[
+ {
+  "id": "popular_signal_a",
+  "alphaCount": 60000,
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "type": "MATRIX",
+  "description": "Synthetic example field (not real BRAIN data)."
+ },
+ {
+  "id": "rare_signal_b",
+  "alphaCount": 20000,
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "type": "MATRIX",
+  "description": "Synthetic example field (not real BRAIN data)."
+ },
+ {
+  "id": "signal_c",
+  "alphaCount": 5000,
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "type": "MATRIX",
+  "description": "Synthetic example field (not real BRAIN data)."
+ },
+ {
+  "id": "signal_d",
+  "alphaCount": 800,
+  "region": "USA",
+  "universe": "TOP3000",
+  "delay": 1,
+  "type": "MATRIX",
+  "description": "Synthetic example field (not real BRAIN data)."
+ }
+]

@@ -1,0 +1,17 @@
+credential.txt
+telegram_credentials.json
+alpha_db.json
+batch_submit_results.json
+*.pyc
+__pycache__/
+.DS_Store
+.env
+.venv/
+venv/
+*.egg-info/
+
+# DB/ 是每次執行的個人研究產物(alpha 任務暫存、登入態快取、GA/回測結果 CSV),
+# 可能牽涉個人帳號的研究內容,不進版本控制,但資料夾結構(見 src/paths.py)本身是固定的。
+DB/
+*.egg-info/
+.pytest_cache/
